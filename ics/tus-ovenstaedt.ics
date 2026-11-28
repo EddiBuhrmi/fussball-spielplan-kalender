@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e4197ccc89fa7a2570138d0c4ca1e76902b142d3fc46cb839c985eff3e41fc31@fussba
- ll-spielplan-kalender
-DTSTAMP:20260926T215713Z
-DTSTART;TZID=Europe/Berlin:20260926T123000
-DTEND;TZID=Europe/Berlin:20260926T141500
-SUMMARY:FJ Minden-Süd - TuS Petershagen/​Ovenstädt (0:1)
-DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/fj-minde
- n-sued-tus-petershagen-ovenstaedt/-/spiel/031Q9M7K08000000VS5489BUVSV0FPBG
-URL:https://www.fussball.de/spiel/fj-minden-sued-tus-petershagen-ovenstaedt
- /-/spiel/031Q9M7K08000000VS5489BUVSV0FPBG
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:50e3d7167db5f978db371c44d358314f09f13eb7812bdfe58b355cd12e8c44a0@fussba
  ll-spielplan-kalender
 DTSTAMP:20260929T194515Z
@@ -176,15 +162,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:12170994b550215a85e22e114910ec5e67b19b8820a0f6d31849e35ee0f99425@fussba
  ll-spielplan-kalender
-DTSTAMP:20261103T002133Z
+DTSTAMP:20261128T145934Z
 DTSTART;TZID=Europe/Berlin:20261128T123000
 DTEND;TZID=Europe/Berlin:20261128T141500
-SUMMARY:TuS Petershagen/​Ovenstädt - SC Hille
-DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/tus-pete
- rshagen-ovenstaedt-sc-hille/-/spiel/032ISTUISK000000VS5489BUVSGKI48U
+SUMMARY:[Ausfall] TuS Petershagen/​Ovenstädt - SC Hille
+DESCRIPTION:Wettbewerb: Kreisliga A\nStatus: Ausfall\nhttps://www.fussball.
+ de/spiel/tus-petershagen-ovenstaedt-sc-hille/-/spiel/032ISTUISK000000VS548
+ 9BUVSGKI48U
 URL:https://www.fussball.de/spiel/tus-petershagen-ovenstaedt-sc-hille/-/spi
  el/032ISTUISK000000VS5489BUVSGKI48U
-STATUS:CONFIRMED
+STATUS:CANCELLED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -316,6 +303,20 @@ DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/tus-pete
  89BUVSGKI48U
 URL:https://www.fussball.de/spiel/tus-petershagen-ovenstaedt-jfv-lohe-bad-o
  eynhausen-ii/-/spiel/032ISTUK84000000VS5489BUVSGKI48U
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:cef988aa8e08994cd726764ef24c556e3275d21a98bb2c74147a2ccb6d913407@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261128T145934Z
+DTSTART;TZID=Europe/Berlin:20270424T123000
+DTEND;TZID=Europe/Berlin:20270424T141500
+SUMMARY:JSG Am Wiehen - TuS Petershagen/​Ovenstädt
+DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/jsg-am-w
+ iehen-tus-petershagen-ovenstaedt/-/spiel/032ISTUKG0000000VS5489BUVSGKI48U
+URL:https://www.fussball.de/spiel/jsg-am-wiehen-tus-petershagen-ovenstaedt/
+ -/spiel/032ISTUKG0000000VS5489BUVSGKI48U
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
