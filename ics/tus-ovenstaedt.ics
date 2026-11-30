@@ -189,66 +189,6 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:89ac357d48ed0f3842a4eb621417ba6c85504e8c3510252da4d3bddd8a8817e7@fussba
- ll-spielplan-kalender
-DTSTAMP:20261103T002133Z
-DTSTART;TZID=Europe/Berlin:20261212T151200
-DTEND;TZID=Europe/Berlin:20261212T165700
-SUMMARY:[Absetzung] TuS Petershagen/​Ovenstädt - VfR Wellensiek
-DESCRIPTION:Wettbewerb: Vereinsturnier\nStatus: Absetzung\nhttps://www.fuss
- ball.de/spiel/tus-petershagen-ovenstaedt-vfr-wellensiek/-/spiel/032I30H6SC
- 000000VS5489BTVU989P58
-URL:https://www.fussball.de/spiel/tus-petershagen-ovenstaedt-vfr-wellensiek
- /-/spiel/032I30H6SC000000VS5489BTVU989P58
-STATUS:CANCELLED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:90b4c92b57ba06c8bfaf30a6f58bc1a55ad505b67d18effc77cdfa59fbd529b4@fussba
- ll-spielplan-kalender
-DTSTAMP:20261103T002133Z
-DTSTART;TZID=Europe/Berlin:20261212T160000
-DTEND;TZID=Europe/Berlin:20261212T174500
-SUMMARY:[Absetzung] FC Unterföhring U12 - TuS Petershagen/​Ovenstädt
-DESCRIPTION:Wettbewerb: Vereinsturnier\nStatus: Absetzung\nhttps://www.fuss
- ball.de/spiel/fc-unterfoehring-u12-tus-petershagen-ovenstaedt/-/spiel/032I
- 30H6TS000000VS5489BTVU989P58
-URL:https://www.fussball.de/spiel/fc-unterfoehring-u12-tus-petershagen-oven
- staedt/-/spiel/032I30H6TS000000VS5489BTVU989P58
-STATUS:CANCELLED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:97360b56719f4f1e23d0fac9938735546efb525f3118ababa4bbd4d2639cfd0a@fussba
- ll-spielplan-kalender
-DTSTAMP:20261103T002133Z
-DTSTART;TZID=Europe/Berlin:20261212T164800
-DTEND;TZID=Europe/Berlin:20261212T183300
-SUMMARY:[Absetzung] SpVg. Heepen - TuS Petershagen/​Ovenstädt
-DESCRIPTION:Wettbewerb: Vereinsturnier\nStatus: Absetzung\nhttps://www.fuss
- ball.de/spiel/spvg-heepen-tus-petershagen-ovenstaedt/-/spiel/032I30H6V4000
- 000VS5489BTVU989P58
-URL:https://www.fussball.de/spiel/spvg-heepen-tus-petershagen-ovenstaedt/-/
- spiel/032I30H6V4000000VS5489BTVU989P58
-STATUS:CANCELLED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:82ee6e63fc813637ff70c4cabb0f8980028a43c2b2295036a94215c792d4bf3f@fussba
- ll-spielplan-kalender
-DTSTAMP:20261103T002133Z
-DTSTART;TZID=Europe/Berlin:20261212T181200
-DTEND;TZID=Europe/Berlin:20261212T195700
-SUMMARY:[Absetzung] TuS Petershagen/​Ovenstädt - TuS Bad Oeynhausen
-DESCRIPTION:Wettbewerb: Vereinsturnier\nStatus: Absetzung\nhttps://www.fuss
- ball.de/spiel/tus-petershagen-ovenstaedt-tus-bad-oeynhausen/-/spiel/032I30
- H70O000000VS5489BTVU989P58
-URL:https://www.fussball.de/spiel/tus-petershagen-ovenstaedt-tus-bad-oeynha
- usen/-/spiel/032I30H70O000000VS5489BTVU989P58
-STATUS:CANCELLED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:d9e34353798f0d328c2fb763bea5bee62f1d3a552db701b49f3a018c292a5a3a@fussba
  ll-spielplan-kalender
 DTSTAMP:20261103T002133Z
@@ -317,6 +257,34 @@ DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/jsg-am-w
  iehen-tus-petershagen-ovenstaedt/-/spiel/032ISTUKG0000000VS5489BUVSGKI48U
 URL:https://www.fussball.de/spiel/jsg-am-wiehen-tus-petershagen-ovenstaedt/
  -/spiel/032ISTUKG0000000VS5489BUVSGKI48U
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:78596df183a64aee733c59a576585ac8c3d1d95a665f38619b34b9e8b200a0c2@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261130T144839Z
+DTSTART;TZID=Europe/Berlin:20270513T180000
+DTEND;TZID=Europe/Berlin:20270513T194500
+SUMMARY:SC Hille - TuS Petershagen/​Ovenstädt
+DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/sc-hille
+ -tus-petershagen-ovenstaedt/-/spiel/032ISTUL20000000VS5489BUVSGKI48U
+URL:https://www.fussball.de/spiel/sc-hille-tus-petershagen-ovenstaedt/-/spi
+ el/032ISTUL20000000VS5489BUVSGKI48U
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a5438c8fddbb87df80d14aa5f00275fbd33fbf315f589ee33ad51318418d5ab6@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261130T144839Z
+DTSTART;TZID=Europe/Berlin:20270522T144500
+DTEND;TZID=Europe/Berlin:20270522T163000
+SUMMARY:FSG Weserland - TuS Petershagen/​Ovenstädt
+DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/fsg-wese
+ rland-tus-petershagen-ovenstaedt/-/spiel/032ISTUL7O000000VS5489BUVSGKI48U
+URL:https://www.fussball.de/spiel/fsg-weserland-tus-petershagen-ovenstaedt/
+ -/spiel/032ISTUL7O000000VS5489BUVSGKI48U
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
