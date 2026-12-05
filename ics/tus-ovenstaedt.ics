@@ -28,7 +28,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:50e3d7167db5f978db371c44d358314f09f13eb7812bdfe58b355cd12e8c44a0@fussba
  ll-spielplan-kalender
-DTSTAMP:20260929T194515Z
+DTSTAMP:20261205T194623Z
 DTSTART;TZID=Europe/Berlin:20260929T171500
 DTEND;TZID=Europe/Berlin:20260929T190000
 SUMMARY:TuS Petershagen/​Ovenstädt - SC RW Maaslingen (1:2)
@@ -285,6 +285,21 @@ DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/fsg-wese
  rland-tus-petershagen-ovenstaedt/-/spiel/032ISTUL7O000000VS5489BUVSGKI48U
 URL:https://www.fussball.de/spiel/fsg-weserland-tus-petershagen-ovenstaedt/
  -/spiel/032ISTUL7O000000VS5489BUVSGKI48U
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:50e3d7167db5f978db371c44d358314f09f13eb7812bdfe58b355cd12e8c44a0@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261205T194623Z
+DTSTART;TZID=Europe/Berlin:20270605T123000
+DTEND;TZID=Europe/Berlin:20270605T141500
+SUMMARY:TuS Petershagen/​Ovenstädt - SC RW Maaslingen
+DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/tus-pete
+ rshagen-ovenstaedt-sc-rw-maaslingen/-/spiel/032ISTULL8000000VS5489BUVSGKI4
+ 8U
+URL:https://www.fussball.de/spiel/tus-petershagen-ovenstaedt-sc-rw-maasling
+ en/-/spiel/032ISTULL8000000VS5489BUVSGKI48U
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
