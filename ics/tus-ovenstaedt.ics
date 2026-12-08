@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:50e3d7167db5f978db371c44d358314f09f13eb7812bdfe58b355cd12e8c44a0@fussba
- ll-spielplan-kalender
-DTSTAMP:20261205T194623Z
-DTSTART;TZID=Europe/Berlin:20260929T171500
-DTEND;TZID=Europe/Berlin:20260929T190000
-SUMMARY:TuS Petershagen/​Ovenstädt - SC RW Maaslingen (1:2)
-DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/tus-pete
- rshagen-ovenstaedt-sc-rw-maaslingen/-/spiel/031Q9M7JSG000000VS5489BUVSV0FP
- BG
-URL:https://www.fussball.de/spiel/tus-petershagen-ovenstaedt-sc-rw-maasling
- en/-/spiel/031Q9M7JSG000000VS5489BUVSV0FPBG
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:1d818a3e758232f1a83f1d67aacc2f704a067743da6be40e4ae8e6193775ab73@fussba
  ll-spielplan-kalender
 DTSTAMP:20261001T204437Z
@@ -74,7 +59,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d99bebf07d37bc5c5fc0c856ba3864b9f2fc044dde5a0716eeedd30ce8fddfcb@fussba
  ll-spielplan-kalender
-DTSTAMP:20261121T185638Z
+DTSTAMP:20261208T214045Z
 DTSTART;TZID=Europe/Berlin:20261012T173000
 DTEND;TZID=Europe/Berlin:20261012T191500
 SUMMARY:TuS Petershagen/​Ovenstädt - FSG Weserland (0:0)
@@ -177,10 +162,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d99bebf07d37bc5c5fc0c856ba3864b9f2fc044dde5a0716eeedd30ce8fddfcb@fussba
  ll-spielplan-kalender
-DTSTAMP:20261121T185638Z
+DTSTAMP:20261208T214045Z
 DTSTART;TZID=Europe/Berlin:20261208T173000
 DTEND;TZID=Europe/Berlin:20261208T191500
-SUMMARY:TuS Petershagen/​Ovenstädt - FSG Weserland
+SUMMARY:TuS Petershagen/​Ovenstädt - FSG Weserland (0:2)
 DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/tus-pete
  rshagen-ovenstaedt-fsg-weserland/-/spiel/032ISTUJ0C000000VS5489BUVSGKI48U
 URL:https://www.fussball.de/spiel/tus-petershagen-ovenstaedt-fsg-weserland/
