@@ -288,4 +288,18 @@ URL:https://www.fussball.de/spiel/tus-petershagen-ovenstaedt-sc-rw-maasling
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
+BEGIN:VEVENT
+UID:d69d095a9b9a11aabd67bfd59b6b9fa0a11e88e7cf4f9393f10d8cbf0217bdf8@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261213T034453Z
+DTSTART;TZID=Europe/Berlin:20270612T123000
+DTEND;TZID=Europe/Berlin:20270612T141500
+SUMMARY:Union Minden - TuS Petershagen/​Ovenstädt
+DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/union-mi
+ nden-tus-petershagen-ovenstaedt/-/spiel/032ISTULTO000000VS5489BUVSGKI48U
+URL:https://www.fussball.de/spiel/union-minden-tus-petershagen-ovenstaedt/-
+ /spiel/032ISTULTO000000VS5489BUVSGKI48U
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
 END:VCALENDAR
