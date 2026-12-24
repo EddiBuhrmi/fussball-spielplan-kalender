@@ -28,7 +28,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:50e3d7167db5f978db371c44d358314f09f13eb7812bdfe58b355cd12e8c44a0@fussba
  ll-spielplan-kalender
-DTSTAMP:20261205T194623Z
+DTSTAMP:20261224T160324Z
 DTSTART;TZID=Europe/Berlin:20260929T171500
 DTEND;TZID=Europe/Berlin:20260929T190000
 SUMMARY:TuS Petershagen/​Ovenstädt - SC RW Maaslingen (1:2)
@@ -174,6 +174,81 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:de060ee1cacc8fef73fd3a15bd6e20cd2385ec8ff915b515c959fe188cbaafc8@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261224T160324Z
+DTSTART;TZID=Europe/Berlin:20270103T094100
+DTEND;TZID=Europe/Berlin:20270103T112600
+SUMMARY:FSG Weserland - TuS Petershagen/​Ovenstädt
+DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/fsg-w
+ eserland-tus-petershagen-ovenstaedt/-/spiel/0333RNL5JC000000VS5489BTVUE3G8
+ 4H
+URL:https://www.fussball.de/spiel/fsg-weserland-tus-petershagen-ovenstaedt/
+ -/spiel/0333RNL5JC000000VS5489BTVUE3G84H
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:980d32f6a6c5a8cf1e2efd65a94fe6c9183cd2277fe8fefc8aead82456908773@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261224T160324Z
+DTSTART;TZID=Europe/Berlin:20270103T102500
+DTEND;TZID=Europe/Berlin:20270103T121000
+SUMMARY:TuS Petershagen/​Ovenstädt - JSG Holzhausen/​Hausberge
+DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/tus-p
+ etershagen-ovenstaedt-jsg-holzhausen-hausberge/-/spiel/0333RNL5L0000000VS5
+ 489BTVUE3G84H
+URL:https://www.fussball.de/spiel/tus-petershagen-ovenstaedt-jsg-holzhausen
+ -hausberge/-/spiel/0333RNL5L0000000VS5489BTVUE3G84H
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1d0e23e33448f9f26fcf6b59d98e2f0b1efb789c48bce8d8bcd203b5e54f44f0@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261224T160324Z
+DTSTART;TZID=Europe/Berlin:20270103T105800
+DTEND;TZID=Europe/Berlin:20270103T124300
+SUMMARY:SVKT 07 Minden 2 hellblau - TuS Petershagen/​Ovenstädt
+DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/svkt-
+ 07-minden-2-hellblau-tus-petershagen-ovenstaedt/-/spiel/0333RNL5M4000000VS
+ 5489BTVUE3G84H
+URL:https://www.fussball.de/spiel/svkt-07-minden-2-hellblau-tus-petershagen
+ -ovenstaedt/-/spiel/0333RNL5M4000000VS5489BTVUE3G84H
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f806b4d72f04af8327e887dfae9c3ee3a12975c63ff5a3dfc875e55ca0d23d1b@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261224T160324Z
+DTSTART;TZID=Europe/Berlin:20270103T112000
+DTEND;TZID=Europe/Berlin:20270103T130500
+SUMMARY:TuS Petershagen/​Ovenstädt - SC RW Maaslingen
+DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/tus-p
+ etershagen-ovenstaedt-sc-rw-maaslingen/-/spiel/0333RNL5NG000000VS5489BTVUE
+ 3G84H
+URL:https://www.fussball.de/spiel/tus-petershagen-ovenstaedt-sc-rw-maasling
+ en/-/spiel/0333RNL5NG000000VS5489BTVUE3G84H
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d0fdfcc1d60d5a05050dcfbee9e723ba429af7fd8c515efb9a43d440850db91e@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261224T160324Z
+DTSTART;TZID=Europe/Berlin:20270103T114200
+DTEND;TZID=Europe/Berlin:20270103T132700
+SUMMARY:TuS Petershagen/​Ovenstädt - SVKT 07 Minden 2 dunkelblau
+DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/tus-p
+ etershagen-ovenstaedt-svkt-07-minden-2-dunkelblau/-/spiel/0333RNL5OS000000
+ VS5489BTVUE3G84H
+URL:https://www.fussball.de/spiel/tus-petershagen-ovenstaedt-svkt-07-minden
+ -2-dunkelblau/-/spiel/0333RNL5OS000000VS5489BTVUE3G84H
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:24bdd3c30e2d828dbbfc343b6871f1745102f0ac31135aa6145a11306e7773ef@fussba
  ll-spielplan-kalender
 DTSTAMP:20261216T020912Z
@@ -239,78 +314,6 @@ DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/tus-pete
  I48U
 URL:https://www.fussball.de/spiel/tus-petershagen-ovenstaedt-tus-bad-oeynha
  usen/-/spiel/032ISTUK04000000VS5489BUVSGKI48U
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:cf0c0e0a85adaec2fdd71da04b79cc0208b7ec0e5f2c4e66c10efa7c80e46808@fussba
- ll-spielplan-kalender
-DTSTAMP:20261125T025404Z
-DTSTART;TZID=Europe/Berlin:20270417T123000
-DTEND;TZID=Europe/Berlin:20270417T141500
-SUMMARY:TuS Petershagen/​Ovenstädt - JFV Lohe-Bad Oeynhausen II
-DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/tus-pete
- rshagen-ovenstaedt-jfv-lohe-bad-oeynhausen-ii/-/spiel/032ISTUK84000000VS54
- 89BUVSGKI48U
-URL:https://www.fussball.de/spiel/tus-petershagen-ovenstaedt-jfv-lohe-bad-o
- eynhausen-ii/-/spiel/032ISTUK84000000VS5489BUVSGKI48U
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:cef988aa8e08994cd726764ef24c556e3275d21a98bb2c74147a2ccb6d913407@fussba
- ll-spielplan-kalender
-DTSTAMP:20261128T145934Z
-DTSTART;TZID=Europe/Berlin:20270424T123000
-DTEND;TZID=Europe/Berlin:20270424T141500
-SUMMARY:JSG Am Wiehen - TuS Petershagen/​Ovenstädt
-DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/jsg-am-w
- iehen-tus-petershagen-ovenstaedt/-/spiel/032ISTUKG0000000VS5489BUVSGKI48U
-URL:https://www.fussball.de/spiel/jsg-am-wiehen-tus-petershagen-ovenstaedt/
- -/spiel/032ISTUKG0000000VS5489BUVSGKI48U
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:78596df183a64aee733c59a576585ac8c3d1d95a665f38619b34b9e8b200a0c2@fussba
- ll-spielplan-kalender
-DTSTAMP:20261130T144839Z
-DTSTART;TZID=Europe/Berlin:20270513T180000
-DTEND;TZID=Europe/Berlin:20270513T194500
-SUMMARY:SC Hille - TuS Petershagen/​Ovenstädt
-DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/sc-hille
- -tus-petershagen-ovenstaedt/-/spiel/032ISTUL20000000VS5489BUVSGKI48U
-URL:https://www.fussball.de/spiel/sc-hille-tus-petershagen-ovenstaedt/-/spi
- el/032ISTUL20000000VS5489BUVSGKI48U
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:a5438c8fddbb87df80d14aa5f00275fbd33fbf315f589ee33ad51318418d5ab6@fussba
- ll-spielplan-kalender
-DTSTAMP:20261130T144839Z
-DTSTART;TZID=Europe/Berlin:20270522T144500
-DTEND;TZID=Europe/Berlin:20270522T163000
-SUMMARY:FSG Weserland - TuS Petershagen/​Ovenstädt
-DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/fsg-wese
- rland-tus-petershagen-ovenstaedt/-/spiel/032ISTUL7O000000VS5489BUVSGKI48U
-URL:https://www.fussball.de/spiel/fsg-weserland-tus-petershagen-ovenstaedt/
- -/spiel/032ISTUL7O000000VS5489BUVSGKI48U
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:50e3d7167db5f978db371c44d358314f09f13eb7812bdfe58b355cd12e8c44a0@fussba
- ll-spielplan-kalender
-DTSTAMP:20261205T194623Z
-DTSTART;TZID=Europe/Berlin:20270605T123000
-DTEND;TZID=Europe/Berlin:20270605T141500
-SUMMARY:TuS Petershagen/​Ovenstädt - SC RW Maaslingen
-DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/tus-pete
- rshagen-ovenstaedt-sc-rw-maaslingen/-/spiel/032ISTULL8000000VS5489BUVSGKI4
- 8U
-URL:https://www.fussball.de/spiel/tus-petershagen-ovenstaedt-sc-rw-maasling
- en/-/spiel/032ISTULL8000000VS5489BUVSGKI48U
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
