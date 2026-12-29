@@ -261,59 +261,60 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:12170994b550215a85e22e114910ec5e67b19b8820a0f6d31849e35ee0f99425@fussba
+UID:27bbe820c8e6839b82f1d1596edb9ba74f8f4958ff3717fb99b32a63385d511b@fussba
  ll-spielplan-kalender
-DTSTAMP:20261215T055949Z
-DTSTART;TZID=Europe/Berlin:20270227T123000
-DTEND;TZID=Europe/Berlin:20270227T141500
-SUMMARY:TuS Petershagen/​Ovenstädt - SC Hille
-DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/tus-pete
- rshagen-ovenstaedt-sc-hille/-/spiel/032ISTUISK000000VS5489BUVSGKI48U
+DTSTAMP:20261229T193640Z
+DTSTART;TZID=Europe/Berlin:20270130T171200
+DTEND;TZID=Europe/Berlin:20270130T185700
+SUMMARY:Spvgg Union Varl - TuS Petershagen/​Ovenstädt
+DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/spvgg
+ -union-varl-tus-petershagen-ovenstaedt/-/spiel/0335EC96CS000000VS5489BTVUE
+ 3G84H
+URL:https://www.fussball.de/spiel/spvgg-union-varl-tus-petershagen-ovenstae
+ dt/-/spiel/0335EC96CS000000VS5489BTVUE3G84H
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:11bfbaf3c6c570eabb47474dca3477ad7fb7eb0bb99883b4ceb488f5c248ff0b@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261229T193640Z
+DTSTART;TZID=Europe/Berlin:20270130T173600
+DTEND;TZID=Europe/Berlin:20270130T192100
+SUMMARY:TuS Petershagen/​Ovenstädt - SC Hille B
+DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/tus-p
+ etershagen-ovenstaedt-sc-hille-ii/-/spiel/0335EC96DS000000VS5489BTVUE3G84H
+URL:https://www.fussball.de/spiel/tus-petershagen-ovenstaedt-sc-hille-ii/-/
+ spiel/0335EC96DS000000VS5489BTVUE3G84H
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:cc8b86899dd6e25d12770bed613293a37b96db7da09a6d6559d48bba1628064f@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261229T193640Z
+DTSTART;TZID=Europe/Berlin:20270130T180000
+DTEND;TZID=Europe/Berlin:20270130T194500
+SUMMARY:TuS Petershagen/​Ovenstädt - SC Hille A
+DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/tus-p
+ etershagen-ovenstaedt-sc-hille/-/spiel/0335EC96FG000000VS5489BTVUE3G84H
 URL:https://www.fussball.de/spiel/tus-petershagen-ovenstaedt-sc-hille/-/spi
- el/032ISTUISK000000VS5489BUVSGKI48U
+ el/0335EC96FG000000VS5489BTVUE3G84H
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:d9e34353798f0d328c2fb763bea5bee62f1d3a552db701b49f3a018c292a5a3a@fussba
+UID:0cafa9803624d883c61870a3429b8ebb759d1f9f17236b000e2aafc7b14c00a3@fussba
  ll-spielplan-kalender
-DTSTAMP:20261103T002133Z
-DTSTART;TZID=Europe/Berlin:20270306T123000
-DTEND;TZID=Europe/Berlin:20270306T141500
-SUMMARY:TuS Petershagen/​Ovenstädt - Union Minden
-DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/tus-pete
- rshagen-ovenstaedt-union-minden/-/spiel/032ISTUJH4000000VS5489BUVSGKI48U
-URL:https://www.fussball.de/spiel/tus-petershagen-ovenstaedt-union-minden/-
- /spiel/032ISTUJH4000000VS5489BUVSGKI48U
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:eb0093cbc74c70f2ff0bc22b663b82556ce438a07726f329a02b131836d27928@fussba
- ll-spielplan-kalender
-DTSTAMP:20261114T152757Z
-DTSTART;TZID=Europe/Berlin:20270313T123000
-DTEND;TZID=Europe/Berlin:20270313T141500
-SUMMARY:SVKT 07 Minden - TuS Petershagen/​Ovenstädt
-DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/svkt-07-
- minden-tus-petershagen-ovenstaedt/-/spiel/032ISTUJM8000000VS5489BUVSGKI48U
-URL:https://www.fussball.de/spiel/svkt-07-minden-tus-petershagen-ovenstaedt
- /-/spiel/032ISTUJM8000000VS5489BUVSGKI48U
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:38a479255255659ac2458b8b4c6a205aab5fc2e597382e5fe087e9589005061c@fussba
- ll-spielplan-kalender
-DTSTAMP:20261121T185638Z
-DTSTART;TZID=Europe/Berlin:20270410T123000
-DTEND;TZID=Europe/Berlin:20270410T141500
-SUMMARY:TuS Petershagen/​Ovenstädt - TuS Bad Oeynhausen
-DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/tus-pete
- rshagen-ovenstaedt-tus-bad-oeynhausen/-/spiel/032ISTUK04000000VS5489BUVSGK
- I48U
-URL:https://www.fussball.de/spiel/tus-petershagen-ovenstaedt-tus-bad-oeynha
- usen/-/spiel/032ISTUK04000000VS5489BUVSGKI48U
+DTSTAMP:20261229T193640Z
+DTSTART;TZID=Europe/Berlin:20270130T183600
+DTEND;TZID=Europe/Berlin:20270130T202100
+SUMMARY:SV Bölhorst-Häverstädt - TuS Petershagen/​Ovenstädt
+DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/sv-bo
+ elhorst-haeverstaedt-tus-petershagen-ovenstaedt/-/spiel/0335EC96GS000000VS
+ 5489BTVUE3G84H
+URL:https://www.fussball.de/spiel/sv-boelhorst-haeverstaedt-tus-petershagen
+ -ovenstaedt/-/spiel/0335EC96GS000000VS5489BTVUE3G84H
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
