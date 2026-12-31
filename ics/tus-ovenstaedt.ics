@@ -261,6 +261,21 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:ba64ec8221cb9e59a7f528f776a5686127fded989b407c2a12633c1af73931de@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261231T192508Z
+DTSTART;TZID=Europe/Berlin:20270116T120000
+DTEND;TZID=Europe/Berlin:20270116T134500
+SUMMARY:FC Rot Weiß Kirchlengern II - TuS Petershagen/​Ovenstädt
+DESCRIPTION:Wettbewerb: Kreisfreundschaftsspiele\nhttps://www.fussball.de/s
+ piel/fc-rot-weiss-kirchlengern-ii-tus-petershagen-ovenstaedt/-/spiel/03363
+ P33OK000000VS5489BUVVI69V28
+URL:https://www.fussball.de/spiel/fc-rot-weiss-kirchlengern-ii-tus-petersha
+ gen-ovenstaedt/-/spiel/03363P33OK000000VS5489BUVVI69V28
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:27bbe820c8e6839b82f1d1596edb9ba74f8f4958ff3717fb99b32a63385d511b@fussba
  ll-spielplan-kalender
 DTSTAMP:20261229T193640Z
@@ -300,21 +315,6 @@ DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/tus-p
  etershagen-ovenstaedt-sc-hille/-/spiel/0335EC96FG000000VS5489BTVUE3G84H
 URL:https://www.fussball.de/spiel/tus-petershagen-ovenstaedt-sc-hille/-/spi
  el/0335EC96FG000000VS5489BTVUE3G84H
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:0cafa9803624d883c61870a3429b8ebb759d1f9f17236b000e2aafc7b14c00a3@fussba
- ll-spielplan-kalender
-DTSTAMP:20261229T193640Z
-DTSTART;TZID=Europe/Berlin:20270130T183600
-DTEND;TZID=Europe/Berlin:20270130T202100
-SUMMARY:SV Bölhorst-Häverstädt - TuS Petershagen/​Ovenstädt
-DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/sv-bo
- elhorst-haeverstaedt-tus-petershagen-ovenstaedt/-/spiel/0335EC96GS000000VS
- 5489BTVUE3G84H
-URL:https://www.fussball.de/spiel/sv-boelhorst-haeverstaedt-tus-petershagen
- -ovenstaedt/-/spiel/0335EC96GS000000VS5489BTVUE3G84H
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
